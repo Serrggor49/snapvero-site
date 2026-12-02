@@ -14,8 +14,13 @@
   Формулировки — обобщённые категории данных, а не имена событий и полей: имена меняются
   от версии к версии, и политика от этого устаревает молча. По той же причине здесь нет
   ни сроков хранения в днях, ни сроков ответа: числа, которых мы не контролируем, — это
-  обещание, которое ломается само. Прямо названо только то, что мы держим сами:
-  содержимое проектов наружу не уходит.
+  обещание, которое ломается само.
+
+  Единственное место, где содержимое уходит с устройства, — помощник (раздел 3, решение 020):
+  только после согласия и только то, что мастер сам отправил в чат. Получатель назван
+  категорией — «сторонний поставщик ИИ-моделей», без имён компаний (решение владельца от
+  02.12.2026): поставщик может смениться, а политика от этого устаревать не должна. Менять
+  состав отправляемого помощнику, не меняя раздел 3 и анкеты сторов, нельзя.
 -->
 <html lang="en">
 <head>
@@ -27,13 +32,15 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Snapvero · Effective September 19, 2026</p>
+  <p class="muted">Snapvero · Effective December 2, 2026</p>
 
   <p>
     This policy explains what information the Snapvero mobile application collects, why it
-    is collected, and the choices available to you. Snapvero is an offline application for
-    preparing before-and-after photo reports. It has no user accounts and no server of
-    ours: the projects, photographs and documents you create remain on your device.
+    is collected, and the choices available to you. Snapvero is an application for
+    preparing before-and-after photo reports. It has no user accounts. The projects,
+    photographs and documents you create are stored on your device and are not sent to a
+    server, with one exception that you control: the optional assistant described in
+    section 3 sends what you put into a chat over the internet in order to answer you.
   </p>
 
   <h2>1. Who is responsible</h2>
@@ -49,7 +56,8 @@
     All content you create in the application — projects, photographs and the annotations
     drawn on them, notes and captions, the business details used in report headers, your
     logo, and the files produced on export — is stored locally on your device. It is not
-    transmitted to the developer and is not accessible to us.
+    transmitted to the developer and is not accessible to us; the only exception is what
+    you choose to send to the assistant (section 3).
   </p>
   <p>
     When you share an exported report, the file is handed to the destination you select in
@@ -58,16 +66,74 @@
   </p>
   <p>
     The application requests access to the camera only when you take a photograph for a
-    report. Photographs added from your library are supplied by the operating system's own
+    report or the assistant. Photographs added from your library are supplied by the operating system's own
     picker; the application does not read the contents of your photo library, does not add
     location information to photographs, and does not access contacts or the microphone.
+    If you dictate using your keyboard, Snapvero receives the resulting text. The keyboard
+    or operating system handles the audio.
   </p>
 
-  <h2>3. Information we collect</h2>
+  <h2>3. The assistant</h2>
   <p>
-    The application uses Firebase Analytics and Firebase Crashlytics, both provided by
-    Google LLC, to monitor stability and understand how the application is used. Through
-    these services we receive:
+    The application includes an optional assistant that answers questions about your work.
+    It is the only function that sends content you created off your device, and it does so
+    only with your consent: the application asks for it before the first message and sends
+    nothing without it. You can withdraw consent at any time in the settings of the
+    application, in the “Assistant” section. Every other function works without it.
+  </p>
+  <p>When you send a message to the assistant, the following is transmitted:</p>
+  <ul>
+    <li>
+      <strong>Your messages and photographs</strong> — the text of the messages in that
+      chat and the photographs you attached to them, reduced in size.
+    </li>
+    <li>
+      <strong>A summary of the linked project</strong> — only if you linked the chat to a
+      project: its title and description, the names, notes and statuses of its items,
+      photo captions and counts, the estimate, the measurements and the contents of the
+      last report, as text.
+    </li>
+    <li>
+      <strong>Settings and technical information</strong> — the language, region, units of
+      measurement and trades chosen in the application, the platform and application
+      version, and a randomly generated installation identifier used to apply usage limits.
+    </li>
+  </ul>
+  <p>
+    The application does not add the following to a request: the name, telephone number
+    and address of your client, custom fields, the parties and signatures of acts, your
+    business details, other projects, and photographs you did not attach. Anything you
+    type or photograph yourself is sent as it is, so please do not include information
+    about other people that you are not entitled to share.
+  </p>
+  <p>
+    The request is received by our server, operated by a hosting service provider on our
+    behalf, and is passed to a third-party provider of artificial-intelligence models,
+    which generates the answer and may search the internet to prepare it. Our server does
+    not store the text of your messages, your photographs or the project summary. It keeps
+    usage counters associated with the installation identifier and a technical record of
+    each request — such as its time, platform, application version, language, region and
+    outcome — without the content and without the identifier. The provider of the model
+    processes the content to produce the answer and may retain it for a limited period for
+    purposes such as the prevention of abuse, under its own terms. Under the terms on which
+    we use these services, the content is not used to train models, and we do not use it
+    for that purpose either.
+  </p>
+  <p>
+    You can delete chats in the application. Snapvero’s project archives and automatic
+    project backups omit chats and their attachments. If you back up your iPhone to
+    iCloud or a computer, that device backup can include your chats and attached photos.
+    Deleting a chat in Snapvero does not erase an earlier device backup.
+    AI answers can be inaccurate. Before relying on them, see the
+    <a href="terms.html#assistant">Terms of Use</a>.
+  </p>
+
+  <h2>4. Information we collect</h2>
+  <p>
+    To monitor stability and understand how the application is used, we collect the
+    information listed below through Firebase Analytics and Firebase Crashlytics, provided
+    by Google LLC, and through our own analytics infrastructure hosted by third-party
+    service providers:
   </p>
   <ul>
     <li>
@@ -81,8 +147,8 @@
       system version, application version and language settings.
     </li>
     <li>
-      <strong>Identifiers</strong> — a randomly generated installation identifier
-      assigned by Firebase. No advertising identifier is collected.
+      <strong>Identifiers</strong> — randomly generated installation identifiers, which
+      tell installations apart. No advertising identifier is collected.
     </li>
     <li>
       <strong>Approximate location</strong> — a country or region derived by Google from
@@ -98,9 +164,9 @@
     than with your name or contact details, and we make no attempt to link it to you.
   </p>
 
-  <h2>4. Why we collect it and on what legal basis</h2>
+  <h2>5. Why we collect it and on what legal basis</h2>
   <p>
-    The information described in section 3 is used for one purpose: to keep the
+    The information described in section 4 is used for one purpose: to keep the
     application working correctly and to guide its further development. We identify
     crashes and the builds and devices affected by them, and we observe which features are
     used so that development effort is directed accordingly.
@@ -109,7 +175,10 @@
     Where the General Data Protection Regulation applies, the legal basis for this
     processing is our legitimate interest in maintaining, securing and improving the
     application (Article 6(1)(f)). You have the right to object to processing carried out
-    on this basis; see sections 8 and 9.
+    on this basis; see sections 9 and 10. Content sent to the assistant (section 3) is
+    processed solely to give you the answer you asked for, on the basis of your consent
+    (Article 6(1)(a)), which you may withdraw at any time in the settings of the
+    application.
   </p>
   <p>
     We do not use this information for advertising or profiling, and the application
@@ -118,43 +187,63 @@
     privacy laws.
   </p>
 
-  <h2>5. Your choices</h2>
+  <h2>6. Your choices</h2>
   <p>
     The application does not currently offer an in-application setting to switch
-    diagnostics off. You can prevent the collection described in section 3 by withdrawing
+    diagnostics off. You can prevent the collection described in section 4 by withdrawing
     the application's access to the network in your device settings, or by removing the
-    application. Doing so does not affect any other function: Snapvero is designed to work
-    entirely offline.
+    application. Doing so does not affect any other function except the
+    assistant, which needs a connection: everything else in Snapvero works offline. The
+    assistant has its own switch in the settings of the application; see section 3.
   </p>
 
-  <h2>6. Recipients and international transfers</h2>
+  <h2>7. Recipients and international transfers</h2>
   <p>
     Diagnostic information is processed by Google LLC in its capacity as provider of
     Firebase Analytics and Firebase Crashlytics, under the
     <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy
-    and security terms</a>. No other third party receives data from the application.
+    and security terms</a>. Data collected through our own analytics infrastructure is
+    processed by hosting and communication service providers acting on our behalf, solely
+    for the purpose of delivering it to us. Content sent to the assistant is received by the hosting provider of our server and by
+    the third-party providers of artificial-intelligence models that generate the answer,
+    as described in section 3. No other third party receives data from the application.
   </p>
   <p>
     Google processes this data on servers located in several countries, including the
     United States. Transfers outside the European Economic Area take place under the data
-    protection terms that form part of Google's terms for these services.
+    protection terms that form part of Google's terms for these services. The providers
+    involved in the assistant likewise process data in countries other than your own, which
+    may include the United States, under their data protection terms.
   </p>
 
-  <h2>7. Retention</h2>
+  <h2>8. Retention</h2>
   <p>
-    Because no account exists, we hold no records that identify you. Diagnostic
+    Snapvero does not create user accounts. Diagnostic
     information is kept by Google for limited periods determined by the configuration of
-    the services named in section 6, after which it is deleted or aggregated.
+    the services named in section 7, after which it is deleted or aggregated. Content sent to the
+    assistant is not stored on our server; the provider of the model may keep it for a
+    limited period under its own terms, as described in section 3.
   </p>
   <p>
     Content stored on your device is retained until you delete it. Deleting a project
     removes it and its photographs; removing the application deletes all of its stored
-    data. Application data is not included in system backups, so project content is not
-    copied to cloud backup services. Files you have exported or shared yourself are
-    governed by the rules of the location you saved them to.
+    data. On Android, application data is not included in cloud backups, so project
+    content is not copied to cloud backup services; when a new Android phone is set up by
+    copying data directly from the old one, projects, their photographs, the settings of the
+    application and the last reports are copied to it without passing through the cloud. On
+    iPhone, projects, their
+    photographs, the settings of the application and the last reports are included in the
+    device backup when you have one turned on — iCloud Backup or a backup to a computer —
+    and move with it to a new device; temporary files are left out. Such a backup is kept
+    in your Apple Account or on your computer under Apple's terms and your settings, and is
+    not accessible to us. If you turn on auto backup, the application copies your projects
+    and their photographs to the folder you chose, for example in iCloud Drive; the copy is
+    kept and synchronised by the service that folder belongs to, and is not accessible to us.
+    Files you have exported or shared yourself are governed by the rules of the location you
+    saved them to. We do not keep project backups and cannot restore your projects. See the <a href="terms.html">Terms of Use</a>.
   </p>
 
-  <h2>8. Your rights</h2>
+  <h2>9. Your rights</h2>
   <p>
     Subject to the conditions of applicable law, you have the right to request access to
     your personal data, its rectification or erasure, restriction of processing, and data
@@ -167,23 +256,25 @@
     deleted at any time. For diagnostic information, please note that the data is
     pseudonymous and the corresponding identifier is not shown in the application, so we
     are generally unable to isolate the records relating to a particular person. In
-    practice the effective remedy is the one described in section 5.
+    practice the effective remedy is the one described in section 6. Consent to sending
+    content to the assistant can be withdrawn in the settings of the application at any
+    time; this does not affect what was sent before.
   </p>
 
-  <h2>9. Contact</h2>
+  <h2>10. Contact</h2>
   <p>
     Requests and questions concerning this policy should be addressed to
     <a href="mailto:49serggor@gmail.com">49serggor@gmail.com</a>. Requests concerning
     personal data are answered within the period required by applicable law.
   </p>
 
-  <h2>10. Children</h2>
+  <h2>11. Children</h2>
   <p>
     Snapvero is a professional tool intended for adults and is not directed at children.
     We do not knowingly collect personal data from children.
   </p>
 
-  <h2>11. Changes to this policy</h2>
+  <h2>12. Changes to this policy</h2>
   <p>
     This policy may be updated to reflect changes in the application or in applicable law.
     The revised version is published on this page, and the effective date shown above is
@@ -193,6 +284,7 @@
   <nav>
     <a href="index.html">Home</a>
     <a href="support.html">Support</a>
+    <a href="terms.html">Terms of Use</a>
   </nav>
 </main>
 </body>
