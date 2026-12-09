@@ -8,8 +8,8 @@
   ревьюеры обоих сторов.
 
   Документ обязан описывать фактическое поведение приложения: категории данных совпадают
-  с PrivacyInfo.xcprivacy, анкетой «Безопасность данных» в Play и решениями 002 и 021
-  (атрибуция рекламы через Singular). Менять
+  с PrivacyInfo.xcprivacy, анкетой «Безопасность данных» в Play и решениями 002, 021
+  (атрибуция рекламы через Singular) и 022 (источник установки в своём уведомлении). Менять
   состав телеметрии, не меняя эту страницу и анкеты, нельзя.
 
   Формулировки — обобщённые категории данных, а не имена событий и полей: имена меняются
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Snapvero · Effective December 4, 2026</p>
+  <p class="muted">Snapvero · Effective December 9, 2026</p>
 
   <p>
     This policy explains what information the Snapvero mobile application collects, why it
@@ -184,6 +184,14 @@
     installation resulted from one of our campaigns and may report that result to the
     advertising network that ran the campaign. No content of your projects and no
     information about how you use the application is sent to Singular.
+  </p>
+  <p>
+    When the application tells our own analytics infrastructure about a new installation,
+    it also reports where the installation came from, as far as the store tells the
+    application: on Android, the campaign label of the link that opened Google Play, or that
+    there was none; on iPhone, whether the installation came from an Apple Ads campaign and
+    that campaign's number, as answered by Apple's attribution service. No advertising
+    identifier is read or sent for this.
   </p>
   <p>
     This information is pseudonymous: it is associated with a technical identifier rather
