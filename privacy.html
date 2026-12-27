@@ -9,7 +9,8 @@
 
   Документ обязан описывать фактическое поведение приложения: категории данных совпадают
   с PrivacyInfo.xcprivacy, анкетой «Безопасность данных» в Play и решениями 002, 021
-  (атрибуция рекламы через Singular) и 022 (источник установки в своём уведомлении). Менять
+  (атрибуция рекламы через Singular), 022 (источник установки в своём уведомлении) и 028
+  (покупки через RevenueCat: только для тех, кому подписка продаётся). Менять
   состав телеметрии, не меняя эту страницу и анкеты, нельзя.
 
   Формулировки — обобщённые категории данных, а не имена событий и полей: имена меняются
@@ -33,7 +34,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Snapvero · Effective December 9, 2026</p>
+  <p class="muted">Snapvero · Effective December 27, 2026</p>
 
   <p>
     This policy explains what information the Snapvero mobile application collects, why it
@@ -67,9 +68,22 @@
   </p>
   <p>
     The application requests access to the camera only when you take a photograph for a
-    report or the assistant. Photographs added from your library are supplied by the operating system's own
-    picker; the application does not read the contents of your photo library, does not add
-    location information to photographs, and does not access contacts or the microphone.
+    report or the assistant, or open its stamp camera. Photographs added from your library are supplied by the operating system's own
+    picker; the application does not read the contents of your photo library and does not
+    access contacts or the microphone.
+  </p>
+  <p>
+    The stamp camera asks for your location, while the application is in use only, when you
+    open it. It prints the time, the coordinates and the address of the site on the photograph
+    and writes the time and coordinates into the photograph's metadata; you can switch each of
+    them off. To turn coordinates into an address the application uses the geocoding service
+    of your operating system (Apple on iPhone, Google on Android), which receives the
+    coordinates for that purpose. Your location is not sent to the developer, is not part of
+    the analytics described in section 4 and is not kept anywhere but in the photographs you
+    take. The application also asks for your location if you choose to name a new project by its
+    address: the address found in the same way becomes the project's name and the coordinates are
+    not kept. Stamped copies are saved to your photo library, for which the application asks
+    add-only access on iPhone.
     If you dictate using your keyboard, Snapvero receives the resulting text. The keyboard
     or operating system handles the audio.
   </p>
@@ -97,7 +111,8 @@
     <li>
       <strong>Settings and technical information</strong> — the language, region, units of
       measurement and trades chosen in the application, the platform and application
-      version, and a randomly generated installation identifier used to apply usage limits.
+      version, whether you use the application free of charge or with a subscription, and
+      randomly generated installation identifiers used to apply usage limits.
     </li>
   </ul>
   <p>
@@ -112,9 +127,9 @@
     behalf, and is passed to a third-party provider of artificial-intelligence models,
     which generates the answer and may search the internet to prepare it. Our server does
     not store the text of your messages, your photographs or the project summary. It keeps
-    usage counters associated with the installation identifier and a technical record of
+    usage counters associated with the installation identifiers and a technical record of
     each request — such as its time, platform, application version, language, region and
-    outcome — without the content and without the identifier. The provider of the model
+    outcome — without the content and without the identifiers. The provider of the model
     processes the content to produce the answer and may retain it for a limited period for
     purposes such as the prevention of abuse, under its own terms. Under the terms on which
     we use these services, the content is not used to train models, and we do not use it
@@ -162,13 +177,35 @@
     </li>
     <li>
       <strong>Approximate location</strong> — a country or region derived by Google from
-      the IP address of the connection. Precise location is never collected.
+      the IP address of the connection. Precise location is not part of analytics; it is
+      used only as described in section 2.
     </li>
     <li>
       <strong>Diagnostic data</strong> — crash reports, including the technical state of
       the application at the moment of failure, and basic performance measurements.
     </li>
   </ul>
+  <p>
+    <strong>Subscription availability.</strong> Each time it is started, the application asks
+    our server whether subscriptions are offered in your country. It sends the platform, the
+    application version, the country of your App Store or Google Play account as the store
+    reports it, and the installation identifier shown in the settings of the application. Our
+    server uses this to answer and does not store it. If you contact us and we grant you access
+    individually, we keep that identifier together with the access granted.
+  </p>
+  <p>
+    <strong>Subscriptions.</strong> Subscriptions are sold and billed by the App Store or Google
+    Play; we never receive your payment details. Where subscriptions are offered to you, the
+    application uses RevenueCat, a service provided by RevenueCat, Inc., to show the plans with
+    their prices and to check, renew and restore your subscription. RevenueCat receives a random
+    identifier that it creates for the installation, the records of the purchases made in
+    Snapvero with your store account (which plan, its price and currency, the dates of purchase,
+    renewal and expiry, and whether a free trial was used), the country of your store account,
+    device model, operating system and application version, language, and the IP address of
+    the connection. It does not receive your name, your store account, the advertising
+    identifier of the device or any content of your projects. If subscriptions are not offered
+    to you, the application does not contact RevenueCat.
+  </p>
   <p>
     <strong>Advertising attribution.</strong> We advertise Snapvero on other services. To
     learn which of our campaigns lead to installations, the application uses Singular, a
@@ -204,13 +241,16 @@
     application working correctly and to guide its further development. We identify
     crashes and the builds and devices affected by them, and we observe which features are
     used so that development effort is directed accordingly. The attribution information
-    is used only to measure the effectiveness of our own advertising campaigns.
+    is used only to measure the effectiveness of our own advertising campaigns. Subscription
+    information is used only to provide the subscription you bought: to open the features it
+    includes, to restore it on another device and to keep track of renewals and refunds.
   </p>
   <p>
     Where the General Data Protection Regulation applies, the legal basis for this
     processing is our legitimate interest in maintaining, securing and improving the
     application (Article 6(1)(f)). You have the right to object to processing carried out
-    on this basis; see sections 9 and 10. Content sent to the assistant (section 3) is
+    on this basis; see sections 9 and 10. Subscription information is processed because it is
+    necessary to provide the subscription you asked for (Article 6(1)(b)). Content sent to the assistant (section 3) is
     processed solely to give you the answer you asked for, on the basis of your consent
     (Article 6(1)(a)), which you may withdraw at any time in the settings of the
     application.
@@ -251,15 +291,20 @@
     on our behalf under the
     <a href="https://www.singular.net/privacy-policy/" rel="noopener">Singular privacy
     policy</a>; the advertising network that ran a campaign receives the attribution result
-    for installations from that campaign. No other third party receives data from the
-    application.
+    for installations from that campaign. Subscription information is processed by RevenueCat,
+    Inc. on our behalf under the
+    <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat privacy policy</a>;
+    the purchase itself is handled by Apple or Google under the terms of their stores. When you use the stamp camera, the geocoding
+    service of your operating system receives the coordinates of the photograph to return its
+    address (section 2). No other third party receives data from the application.
   </p>
   <p>
     Google processes this data on servers located in several countries, including the
     United States. Transfers outside the European Economic Area take place under the data
     protection terms that form part of Google's terms for these services. The providers
     involved in the assistant likewise process data in countries other than your own, which
-    may include the United States, under their data protection terms.
+    may include the United States, under their data protection terms. RevenueCat processes
+    subscription information in the United States.
   </p>
 
   <h2>8. Retention</h2>
@@ -267,15 +312,18 @@
     Snapvero does not create user accounts. Diagnostic
     information is kept by Google, and attribution information by Singular, for limited
     periods determined by the configuration of the services named in section 7, after
-    which it is deleted or aggregated. Content sent to the
+    which it is deleted or aggregated. RevenueCat keeps the records of purchases for as long
+    as they are needed to provide the subscription and to meet accounting obligations. Content sent to the
     assistant is not stored on our server; the provider of the model may keep it for a
     limited period under its own terms, as described in section 3.
   </p>
   <p>
     Content stored on your device is retained until you delete it. Deleting a project
     removes it and its photographs; removing the application deletes all of its stored
-    data. On Android, application data is not included in cloud backups, so project
-    content is not copied to cloud backup services; when a new Android phone is set up by
+    data. On Android, the only application data included in cloud backups is a mark showing
+    whether the application was installed before subscriptions were introduced, so that
+    free access can be restored after reinstalling; project
+    content is not copied to cloud backup services. When a new Android phone is set up by
     copying data directly from the old one, projects, their photographs, the settings of the
     application and the last reports are copied to it without passing through the cloud. On
     iPhone, projects, their
